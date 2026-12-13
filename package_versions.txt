@@ -21,7 +21,7 @@ MailKit                                                      4.18.2            d
 Microsoft.AspNetCore.Authentication.OpenIdConnect            10.0.16           dotnet  (+3 duplicates)  
 Microsoft.AspNetCore.Cryptography.Internal                   10.0.16           dotnet  (+2 duplicates)  
 Microsoft.AspNetCore.Cryptography.KeyDerivation              10.0.16           dotnet  (+2 duplicates)  
-Microsoft.Bcl.Cryptography                                   10.0.2            dotnet  (+3 duplicates)  
+Microsoft.Bcl.Cryptography                                   10.0.16           dotnet  (+3 duplicates)  
 Microsoft.Extensions.Configuration                           10.0.16           dotnet  (+4 duplicates)  
 Microsoft.Extensions.Configuration.Abstractions              10.0.16           dotnet  (+4 duplicates)  
 Microsoft.Extensions.Configuration.Binder                    10.0.16           dotnet  (+4 duplicates)  
