@@ -121,7 +121,7 @@ icu-libs                                                     78.1-r0           a
 jq                                                           1.8.2-r0          apk                      
 keyutils-libs                                                1.6.3-r4          apk                      
 krb5-conf                                                    1.0-r2            apk                      
-krb5-libs                                                    1.22.3-r0         apk                      
+krb5-libs                                                    1.22.4-r0         apk                      
 libapk                                                       3.0.12-r0         apk                      
 libattr                                                      2.5.2-r2          apk                      
 libbsd                                                       0.12.2-r0         apk                      
@@ -155,7 +155,7 @@ runtimepack.Microsoft.NETCore.App.Runtime.linux-musl-x64     10.0.16           d
 scanelf                                                      1.3.9-r1          apk                      
 shadow                                                       4.20.4-r0         apk                      
 skalibs-libs                                                 2.15.0.0-r0       apk                      
-sqlite-libs                                                  3.54.1-r0         apk                      
+sqlite-libs                                                  3.54.1-r1         apk                      
 ssl_client                                                   1.37.0-r32        apk                      
 tzdata                                                       2026f-r0          apk                      
 utmps-libs                                                   0.1.3.3-r0        apk                      
