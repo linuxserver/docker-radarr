@@ -1,5 +1,4 @@
 NAME                                                         VERSION           TYPE                    
-BouncyCastle.Cryptography                                    2.7.0             dotnet  (+5 duplicates)  
 Dapper                                                       2.1.100           dotnet  (+5 duplicates)  
 Diacritical.Net                                              1.0.5             dotnet  (+5 duplicates)  
 DryIoc.Microsoft.DependencyInjection                         6.2.0             dotnet  (+1 duplicate)   
@@ -17,7 +16,7 @@ IPAddressRange                                               6.3.0             d
 Ical.Net                                                     5.2.4             dotnet  (+2 duplicates)  
 ImpromptuInterface                                           8.1.0             dotnet  (+3 duplicates)  
 Instances                                                    3.1.0             dotnet  (+5 duplicates)  
-MailKit                                                      4.18.2            dotnet  (+5 duplicates)  
+MailKit                                                      5.2.1             dotnet  (+5 duplicates)  
 Microsoft.AspNetCore.Authentication.OpenIdConnect            10.0.16           dotnet  (+3 duplicates)  
 Microsoft.AspNetCore.Cryptography.Internal                   10.0.16           dotnet  (+2 duplicates)  
 Microsoft.AspNetCore.Cryptography.KeyDerivation              10.0.16           dotnet  (+2 duplicates)  
@@ -57,7 +56,7 @@ Microsoft.IdentityModel.Protocols                            8.26.0            d
 Microsoft.IdentityModel.Protocols.OpenIdConnect              8.26.0            dotnet  (+3 duplicates)  
 Microsoft.IdentityModel.Tokens                               8.26.0            dotnet  (+3 duplicates)  
 Microsoft.OpenApi                                            2.7.5             dotnet  (+2 duplicates)  
-MimeKit                                                      4.18.2            dotnet  (+5 duplicates)  
+MimeKit.Core                                                 5.2.1             dotnet  (+5 duplicates)  
 Mono.Nat                                                     3.0.0             dotnet  (+5 duplicates)  
 MonoTorrent                                                  3.0.2             dotnet  (+5 duplicates)  
 NLog                                                         5.5.1             dotnet  (+7 duplicates)  
